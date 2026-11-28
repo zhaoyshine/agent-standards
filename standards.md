@@ -53,6 +53,7 @@
 - 只记录当前事实，过时内容不留
 - 不写心得感想、不重复记录
 - 不总结、不表明观点
+- not fossil comment，not stale reference
 
 ## 绝对禁止
 
